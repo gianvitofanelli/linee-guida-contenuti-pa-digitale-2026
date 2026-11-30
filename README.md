@@ -1,6 +1,6 @@
 # Linee guida di content design di PA digitale 2026
 
-Le regole per scrivere i contenuti di PA digitale 2026: sito pubblico, area riservata, comunicazioni agli enti, assistente virtuale e allegati degli avvisi. Versione 1.2.
+Le regole per scrivere i contenuti di PA digitale 2026: sito pubblico, area riservata, comunicazioni agli enti, assistente virtuale e allegati degli avvisi. Versione 1.0.
 
 Il testo sta nei file di `content/`, un file per capitolo. Il sito si genera da lì: la revisione si fa su GitHub, con pull request e issue.
 
