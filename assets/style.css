@@ -47,6 +47,7 @@ table.sino th:last-child::before{content:"✕ ";color:var(--bs-danger,#d9364f)}
 .pn.next{margin-left:auto;text-align:right}
 
 /* Ricerca */
+#search-modal .modal-body{padding-bottom:24px}
 #search-form .form-group{margin-bottom:16px}
 .results{margin-top:0}
 .results a{display:block;padding:10px 0;text-decoration:none;border-bottom:1px solid var(--bs-border-color,#d9dadb)}
