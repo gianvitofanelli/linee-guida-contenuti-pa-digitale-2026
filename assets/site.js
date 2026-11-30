@@ -72,7 +72,7 @@
         var a = document.createElement('a');
         a.href = c.slug + '.html?q=' + encodeURIComponent(q.trim());
         var s = document.createElement('strong');
-        s.textContent = (c.num ? c.num + '. ' : '') + c.title;
+        s.textContent = c.title;
         var m = document.createElement('small');
         m.textContent = snippet(c.text, ql);
         a.appendChild(s); a.appendChild(m); box.appendChild(a);
