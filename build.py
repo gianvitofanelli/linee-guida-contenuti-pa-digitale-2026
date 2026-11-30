@@ -303,8 +303,9 @@ def page(title, body, current, crumbs, extra_head=""):
       <div class="modal-body">
         <form role="search" id="search-form" action="#" onsubmit="return false">
           <div class="form-group">
-            <label for="q">Cerca per parola, per esempio Pec, grassetto o CUP</label>
-            <input id="q" type="search" class="form-control" autocomplete="off" aria-controls="results" aria-describedby="q-status">
+            <label for="q" class="visually-hidden">Cerca nelle linee guida</label>
+            <input id="q" type="search" class="form-control autocomplete" placeholder="Cerca per parola, per esempio Pec, grassetto o CUP" autocomplete="off" aria-controls="results" aria-describedby="q-status">
+            <span class="autocomplete-icon" aria-hidden="true">{icon("search", "icon-sm")}</span>
           </div>
         </form>
         <p id="q-status" class="visually-hidden" role="status" aria-live="polite"></p>
